@@ -39,12 +39,12 @@ Currently:   Building end-to-end apps with MERN / PERN,
 Exploring:   Deep Learning, LLMs, Intelligent Agents,Agentic & GenAI
 Location:    Karachi, Pakistan
 ```
-
-- ⚡ I turn complex problems into clean, working code
-- 🧠 Passionate about merging **full-Stack Engineering** with **AI**
+- 🏗️ Building **scalable systems** that solve real-world problems
+- 🧠 Exploring the intersection of **Full-Stack Engineering and AI**
+- ⚡ Designing and developing **AI-powered applications and intelligent systems**
 - 🧩 Solved **150+ problems** on LeetCode
-- 🌱 Always learning, always shipping
-- 📫 **mohatkumar44@gmail.com**
+- 🌱 Always learning, building, and pushing boundaries
+- 📫 **[mohatkumar44@gmail.com](mailto:mohatkumar44@gmail.com)**
 
 </td>
 <td width="40%" valign="top" align="center">
